@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conferência de Gabaritos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Conferência de Gabaritos</h1>
+      <p class="subtitle">Compare o MANUAL (multi-matéria) com a Planilha de Conferência</p>
+    </header>
+
+    <section class="upload-card">
+      <div class="upload-slot">
+        <span class="slot-label">01 — MANUAL (Gabarito Oficial)</span>
+        <label for="file-oficial" class="dropzone" id="dropzone-oficial">
+          <span id="dropzone-oficial-text">Arraste ou clique para selecionar</span>
+          <input type="file" id="file-oficial" accept=".xlsx,.xls,.xlsm" hidden />
+        </label>
+      </div>
+
+      <div class="upload-slot">
+        <span class="slot-label">02 — Planilha de Conferência</span>
+        <label for="file-conferencia" class="dropzone" id="dropzone-conferencia">
+          <span id="dropzone-conferencia-text">Arraste ou clique para selecionar</span>
+          <input type="file" id="file-conferencia" accept=".xlsx,.xls,.xlsm" hidden />
+        </label>
+      </div>
+
+      <label class="checkbox-row">
+        <input type="checkbox" id="apenas-divergencias" checked />
+        Relatório para download: apenas divergências
+      </label>
+
+      <label class="checkbox-row">
+        <input type="checkbox" id="restringir-revisado" />
+        A conferência é um recorte (só questões já revisadas) — ignorar as
+        que não aparecem nela
+      </label>
+
+      <button id="verify-btn" disabled>Comparar</button>
+    </section>
+
+    <section id="loading" class="hidden">
+      <div class="spinner"></div>
+      <p>Comparando planilhas...</p>
+    </section>
+
+    <section id="result" class="hidden"></section>
+
+    <section id="error" class="hidden error-box"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+2026-08-01 21:00:19 | INFO     | gabarito_app | Abas ignoradas em 'tmphix82tho.xlsx' (sem coluna ID/Gabarito detectável ou vazias): CONTROLE, CONTROLE GERAL, EXCLUÍDAS, MAT - NÍVEL, MAT - EST, MAT - DET., NAT - NÍVEL, FIS - EST, FÍS - DET., BIO - EST., BIO - DET., QUÍ - EST., TEMÁTICAS DE REDAÇÃO, DETALHAMENTO CADERNOS, CURSOS 6 MESES | MANUAL 2023, QUÍ - DET., LING-NÍVEL, POR - EST, POR - DET., LIT - EST, LIT - DET, ART - EST, ART - DET, ED.FÍSICA- EST, ED. FÍSICA-DET, ING EST, LIN - EST, ING DET, ESP EST, ESP DET, HUM - NÍVEL, HIS - EST., HIS - DET., GEO - EST., GEO - DET., SOC - EST, SOC - DET., HUMANAS - JUNTO, FIL - EST, FIL - DET.
+2026-08-01 21:00:19 | INFO     | gabarito_app | Aba 'BIOLOGIA - CONTROLE ' (matéria 'BIOLOGIA') substituída pelo conteúdo de 'Cópia de NATUREZA - CONTROLE' (fonte prioritária/corrigida).
+2026-08-01 21:00:19 | INFO     | gabarito_app | Aba 'FÍSICA CONTROLE' (matéria 'FÍSICA') substituída pelo conteúdo de 'Cópia de NATUREZA - CONTROLE' (fonte prioritária/corrigida).
+2026-08-01 21:00:19 | INFO     | gabarito_app | Aba 'QUÍMICA CONTROLE' (matéria 'QUÍMICA') substituída pelo conteúdo de 'Cópia de NATUREZA - CONTROLE' (fonte prioritária/corrigida).
+2026-08-01 21:00:19 | INFO     | gabarito_app | Arquivo 'tmphix82tho.xlsx' lido: 18 matéria(s) reconhecida(s) (MATEMÁTICA- CONTROLE, NATUREZA - CONTROLE, MAT JUNTO, BIOLOGIA - CONTROLE , FÍSICA CONTROLE, QUÍMICA CONTROLE, LIN - CONTROLE, POR - CONTROLE, LIT- CONTROLE , ART - CONTROLE, ED.FÍSICA- CONTROLE, ING - CONTROLE, ESP-CONTROLE, HUM - CONTROLE, HIST- CONTROLE, GEO CONTROLE, SOC CONTROLE, FIL CONTROLE).
+2026-08-01 21:00:20 | INFO     | gabarito_app | Abas ignoradas em 'tmp7joncp3_.xlsx' (sem coluna ID/Gabarito detectável ou vazias): INCONSISTÊNCIAS
+2026-08-01 21:00:20 | INFO     | gabarito_app | Formato multi-aba não reconhecido em 'tmp7joncp3_.xlsx'. Tentando formato de aba única com coluna Matéria...
+2026-08-01 21:00:20 | INFO     | gabarito_app | Arquivo 'tmp7joncp3_.xlsx' lido como aba única com coluna Matéria. Coluna de gabarito utilizada: 'GABARITO ARQUIVO'.
+2026-08-01 21:00:20 | INFO     | gabarito_app | Ignoradas 83 questão(ões) de 'tmp7joncp3_.xlsx' por extração ambígua/conflitante (ver Evidência/Observação).
+2026-08-01 21:00:20 | INFO     | gabarito_app | Arquivo 'tmp7joncp3_.xlsx' lido: 3 matéria(s) reconhecida(s) via coluna Matéria (BIOLOGIA, FÍSICA, QUÍMICA).
+2026-08-01 21:00:20 | INFO     | gabarito_app | Iniciando comparação: 198 questões oficiais, 197 de conferência.
+2026-08-01 21:00:20 | WARNING  | gabarito_app | IDs duplicados no Gabarito Oficial (mantida 1ª ocorrência): ['17867']
+2026-08-01 21:00:20 | INFO     | gabarito_app | Comparação concluída em 0.00s. OK=180, Divergentes=16, Ausentes=0, Vazios=1.
+2026-08-01 21:00:20 | INFO     | gabarito_app | Iniciando comparação: 111 questões oficiais, 110 de conferência.
+2026-08-01 21:00:20 | WARNING  | gabarito_app | IDs duplicados no Gabarito Oficial (mantida 1ª ocorrência): ['17898']
+2026-08-01 21:00:20 | INFO     | gabarito_app | Comparação concluída em 0.00s. OK=99, Divergentes=11, Ausentes=0, Vazios=0.
+2026-08-01 21:00:20 | INFO     | gabarito_app | Iniciando comparação: 139 questões oficiais, 139 de conferência.
+2026-08-01 21:00:20 | INFO     | gabarito_app | Comparação concluída em 0.00s. OK=127, Divergentes=12, Ausentes=0, Vazios=0.
+2026-08-01 21:00:20 | INFO     | gabarito_app | Relatório multi-matéria salvo em '/home/jorge/Downloads/verificador-gabaritos/backend/reports/relatorio_multi_materia_20260801_210020.xlsx'.
